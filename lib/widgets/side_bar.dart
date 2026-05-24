@@ -15,7 +15,7 @@ class _SideBarState extends State<SideBar> {
   Widget build(BuildContext context) {
     return AnimatedContainer(
       duration: const Duration(microseconds: 500),
-      width: iscollapsed ? 64 : 1,
+      width: iscollapsed ? 64 : 150,
       color: AppColors.sideNav,
       child: Column(
         children: [
