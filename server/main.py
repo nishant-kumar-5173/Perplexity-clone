@@ -2,8 +2,8 @@ import asyncio
 
 from fastapi import FastAPI, WebSocket
 
-from server.services.llm_service import LLMService
-from server.services.sort_source_service import SortSourceService
+from services.llm_service import LLMService
+from services.sort_source_service import SortSourceService
 from services.search_service import SearchService
 from pydantic_models.chat_body import ChatBody
 

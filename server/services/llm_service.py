@@ -1,7 +1,7 @@
 import google.generativeai as genai
 from typing import List
 
-from server.config import Settings
+from config import Settings
 
 settings = Settings()
 
